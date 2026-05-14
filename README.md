@@ -7,4 +7,4 @@ Automatização para deixar de seguir quem não te segue de volta no instagram..
 - Rodando o app.py: ``python3 instagram_audit.py``.
 
 ## configurações adicionais:
-Edite o arquivo .env e adicione-o no local correto de acordo com seu sistema operacional. NO linux fica em /home/nome do usuário/
+Edite o arquivo .env e adicione-o no local correto de acordo com seu sistema operacional. NO linux fica em /home/nome do usuário/.env. No Windows geralmente fica na raiz do projeto C:\Usuários\SeuUsuario\Projetos\MeuProjeto\.env
